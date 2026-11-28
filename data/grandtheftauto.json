@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "password": "Free to Copy",
     "records": [
+        {
+            "user": "server81",
+            "link": "https://youtu.be/aHhaJannuFg?si=8X7H-9Kz0ZS-vvv8",
+            "percent": 100,
+            "hz": 60
+        },
     ]
 }
