@@ -164,7 +164,7 @@ export default {
         },
     },
     async mounted() {
-        this.list = await fetchList();
+        this.list = await fetchList('_challengelist.json');
         this.editors = await fetchEditors();
 
         if (!this.list) {
